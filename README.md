@@ -18,7 +18,7 @@ l'évaluation : test sur toute l'année, embargo, clusters appris sans regarder 
 Projet d'équipe, cours « Introduction to AI » (IMT Atlantique).
 `Python` `scikit-learn` `XGBoost` `KMeans` `pandas` `Hugging Face datasets`
 
-### [Plan Patrimoine](https://github.com/briceperrout/Portfolio) · application web complète
+### [Plan Patrimoine](https://github.com/briceperrout/Portfolio) · application web complète · [▶ démo](https://briceperrout.github.io/Portfolio/)
 Simulateur patrimonial, fiscal et retraite pour les épargnants français : PWA local-first, chiffrement de bout en bout
 (AES-GCM), Cloudflare Worker en production, plusieurs centaines de vérifications automatisées.
 `JavaScript (ES modules)` `PWA` `Web Crypto` `Cloudflare Workers` `Python`
