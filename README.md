@@ -11,11 +11,12 @@ et du code Python déterministe garde seul la main sur l'exécution. Sorties des
 expérience contrôlée contre un veto aléatoire, 138 tests dont des tests anti-fuite temporelle.
 `Python` `LangGraph` `LangChain` `Ollama` `Qdrant` `XGBoost` `Optuna` `pytest` `GitHub Actions`
 
-### [sp500-10k-outperformance](https://github.com/briceperrout/sp500-10k-outperformance) · NLP sur les rapports annuels
-Peut-on prédire, à partir du rapport 10-K d'une entreprise du S&P 500, si son action battra l'indice l'année suivante ?
-Embeddings de phrases sur 6 000 rapports, découpage temporel avec embargo, comparaison texte / variables numériques / témoin.
+### [sp500-10k-outperformance](https://github.com/briceperrout/sp500-10k-outperformance) · ML sur 6 000 rapports annuels
+Une action du S&P 500 bat-elle l'indice l'année qui suit son 10-K ? Cible en z-score par année, variables de prix
+antérieures au rapport, walk-forward annuel (LogReg, XGBoost), clustering KMeans de styles. Puis relecture de
+l'évaluation : test sur toute l'année, embargo, clusters appris sans regarder le test. Résultat honnête : AUC 0,52.
 Projet d'équipe, cours « Introduction to AI » (IMT Atlantique).
-`Python` `sentence-transformers` `scikit-learn` `Hugging Face datasets` `pandas`
+`Python` `scikit-learn` `XGBoost` `KMeans` `pandas` `Hugging Face datasets`
 
 ### [Plan Patrimoine](https://github.com/briceperrout/Portfolio) · application web complète
 Simulateur patrimonial, fiscal et retraite pour les épargnants français : PWA local-first, chiffrement de bout en bout
