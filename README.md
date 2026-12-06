@@ -1,6 +1,6 @@
 # Brice Perrout
 
-Étudiant ingénieur en fin de cursus (IMT Atlantique · Polytechnique Montréal), entre IA appliquée et développement logiciel.
+Étudiant ingénieur en fin de cursus (IMT Atlantique), entre IA appliquée et développement logiciel.
 Ce qui m'intéresse : les systèmes multi-agents qu'on peut mesurer et contrôler, et le code qui reste lisible quand le projet grossit.
 
 ## Projets
